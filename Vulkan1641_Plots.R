@@ -1,24 +1,12 @@
 ###############################################################################
 ## Plakat Vulkanausbruch 1641 (Mount Parker, Philippinen)
 ## ModE-RA ensmean + Antriebsreihen (VOLC, TSI)
-##
-## Anpassungen:
-## - Fig1 markiert die Aerosol-/Nachwirkungsphase 1641-1645
-## - Fig2 zeigt 1640 als Vor-Ausbruch-Vergleich sowie 1641-1645
-## - Fig5 nimmt 1641 explizit auf, vermeidet nahe beieinanderliegende Ereignisse
-##   und erweitert das Zeitfenster auf -5 bis +5 Jahre
-## - standardisierte NH-/Europa-Anomalien fuer 1641 werden ausgegeben
-## - robustere NA-Behandlung und aussagekraeftigere Pruefausgaben
-##
-## Hinweis: 1641-1645 ist der im Chen et al. (2020) verwendete Zeitraum
-## des rekonstruierten vulkanischen Aerosolantriebs, nicht zwingend die Dauer
-## eines einzelnen Ausbruchs.
 ###############################################################################
 
 library(ncdf4)
 library(maps)
 
-## ---- 0. Einstellungen (HIER ANPASSEN) ---------------------------------------
+## ---- 0. Einstellungen---------------------------------------
 setwd("C:/Users/emili/OneDrive - Universitaet Bern/Master 1. Semester/Climatology/ParkerEruption")
 
 file_temp <- "ModE-RA_ensmean_temp2_abs_1420-2009nc.sec"
