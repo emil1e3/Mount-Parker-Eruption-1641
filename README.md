@@ -24,17 +24,20 @@ ParkerEruption/
 ```
 
 ## Other Files
-Chosen for the poster Figure 1 and 2 because:
+## Figures and Selection for the Poster
+The analysis produced six figures, each illustrating a different aspect of the climatic response to the 1641 Mount Parker eruption.
+For the final poster, Figures 1 and 2 were selected because they provide the clearest overview of the climatic impact of the eruption.
 
 ### `Fig1_timeseries_JJA.pdf`
-Temperature trend 1600–1680, red: smoothed temperature trend using an 11-year average
+This figure was selected because it illustrates the temporal development of temperature anomalies before and after the eruption. It highlights the pronounced cooling in 1641 and the subsequent recovery over the following years. The comparison between the Northern Hemisphere and Europe provides an overview of the regional differences in the temperature response.
 The summer temperature in the Northern Hemisphere jumps in 1641 from slightly positive (1640) to around −0.43 °C compared with the 1606–1635 average. It remained clearly below average until 1643 and recovered by around 1647.
-In Europe, the drop was even more pronounced (around −0.7 °C in 1641).
+In Europe, the drop was even more pronounced (around −0.7 °C in 1641)
 
 ### `Fig2_JJA_temp_maps_1640-1645.pdf`
-1640–1645 – Time frame from the paper
-The cooling is most pronounced over land, particularly over Siberia, Central Asia, North America and the Mediterranean region (down to around −2 °C). It is less pronounced over the oceans – a typical sign of volcanic cooling.
+This figure was selected because it shows the geographical distribution of the cooling following the eruption. It complements Figure 1 by illustrating where the temperature anomalies were strongest and how their spatial extent changed over time. The 1640-1645 frame years were chosen following the research from Chen et al. 2020 which showed that the climatic effects were not limited to the year of the outbreak. The cooling is most pronounced over land, particularly over Siberia, Central Asia, North America and the Mediterranean region (down to around −2 °C). It is less pronounced over the oceans – a typical sign of volcanic cooling.
 It persists over the years, but becomes less pronounced.
+
+Together, these two figures communicate both the temporal evolution and the geographical distribution of the climatic response to the eruption.
 
 ### `Fig3a_DJF_temp_maps.pdf`
 This is consistent with temperature patterns: Northern Eurasia and Northern Europe are significantly too warm, whilst Canada and Central Asia are too cold. This is the well-known ‘winter warming’ following tropical outbursts.
@@ -54,6 +57,8 @@ In Europe, the individual events vary widely (from around −1.2 to +0.5 °C). T
 Volcanic and Solar Forcing: Volcanic aerosols affect the radiation balance by increasing the reflection of solar radiation.
 Changes in solar irradiance also affect the energy balance.
 
+
+
 ## Code
 Scripts should be run in the following order:
 
@@ -62,23 +67,37 @@ Scripts should be run in the following order:
    This script analyses the climatic response to the 1641 Mount Parker volcanic eruption in the Philippines. It uses ModE-RA climate reconstructions to calculate temperature, sea-level pressure and precipitation anomalies. The script generates time series, spatial anomaly maps, superposed epoch analyses and volcanic and solar forcing plots for the period surrounding the eruption.
 
 ## R Environment
-**R version:** —
 
+**R version:** 4.5.1 (2025-06-13 ucrt)
+
+### Required R Packages
+
+| Package | Version |
+| :------ | :------ |
+| `maps`  | 3.4.3   |
+| `ncdf4` | 1.24    |
 ## Scientific References
+
 1. Chen, K., Ning, L., Liu, Z., Liu, J., Yan, M., Sun, W., et al. (2020). One drought and one volcanic eruption influenced the history of China: The Late Ming Dynasty mega-drought. Geophysical Research Letters, 47(16), e2020GL088124. https://doi.org/10.1029/2020GL088124
+   
+2.  Delfin, F. G., Newhall, C. G., Martinez, M. L., Salonga, N. D., Bayon, F. E. B., Trimble, D., Solidum, R. (1997). Geological, 14C, and historical evidence for a 17th Century Eruption of Parker Volcano, Mindanao, Philippines. Journal of the Geological Society of the Philippines, 52(1), 25–42.
+   
+3.  Gao, C., Ludlow, F., Matthews, J. A., Stine, A. R., Robock, A., Pan, Y., Breen, R., Nolan, B., & Sigl, M. (2021). Volcanic climate impacts can act as ultimate and proximate causes of Chinese dynastic collapse. Communications Earth & Environment, 2, Article 234. https://doi.org/10.1038/s43247-021-00284-7
 
-2. Sun, W., Chen, D., Lü, G., Ning, L., Gao, C., Zhang, R., Wang, B., & Liu, J. (2023). Impacts of major volcanic eruptions over the past two millennia on both global and Chinese climates: A review. Science China Earth Sciences, 66. https://doi.org/10.1007/s11430-022-1218-0
+4.  Stoffel, M., Corona, C., Ludlow, F., Sigl, M., Huhtamaa, H., Garnier, E., Helama, S., Guillet, S., Crampsie, A., Kleemann, K., Camenisch, C., McConnell, J., & Gao, C. (2022). Climatic, weather, and socio-economic conditions corresponding to the mid-17th-century eruption cluster. Climate of the Past, 18, 1083–1108. https://doi.org/10.5194/cp-18-1083-2022
 
-3. Stoffel, M., Corona, C., Ludlow, F., Sigl, M., Huhtamaa, H., Garnier, E., Helama, S., Guillet, S., Crampsie, A., Kleemann, K., Camenisch, C., McConnell, J., & Gao, C. (2022). Climatic, weather, and socio-economic conditions corresponding to the mid-17th-century eruption cluster. Climate of the Past, 18, 1083–1108. https://doi.org/10.5194/cp-18-1083-2022
+5.  Yue, W., Chen, F., Torbenson, M. C. A., Zhao, X., Zeng, Z., Xu, Y., Hu, M., Wang, S., Hou, T., Zhang, H., Chen, Y. (2024). Late Ming Dynasty weak monsoon induced a harmonized megadrought across north-to-south China. Communications Earth & Environment, 5, Article 439. https://doi.org/10.1038/s43247-024-01602-5
 
-4. Gao, C., Ludlow, F., Matthews, J. A., Stine, A. R., Robock, A., Pan, Y., Breen, R., Nolan, B., & Sigl, M. (2021). Volcanic climate impacts can act as ultimate and proximate causes of Chinese dynastic collapse. Communications Earth & Environment, 2, Article 234. https://doi.org/10.1038/s43247-021-00284-7
 
-Additional Media Source
-5. St. Galler Tagblatt. (n.d.). Forschung: Klimaschocks durch Vulkane – Naturgewalten schreiben Weltgeschichte. https://www.tagblatt.ch/leben/forschung-klimaschocks-durch-vulkane-naturgewalten-schreiben-weltgeschichte-ld.2217979
 
 ## Data Sources
+The climate analysis is based on the ModE-RA ensemble mean reconstruction.
+The following climate variables were analysed:
+Temperature
+Sea-level pressure (SLP)
+Precipitation
 
-Climate reconstructions: ModE-RA (Modern Era Reanalysis) ensemble mean.
+The main analysis focuses on the period 1640–1645, with additional historical context covering the mid-17th century.
 
 Additional materials: Climatology III course materials.
 
