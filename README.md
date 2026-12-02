@@ -1,1 +1,0 @@
-# Mount-Parker-Eruption-1641
