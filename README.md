@@ -7,8 +7,9 @@ Research into the 1641 eruption of Mount Parker in the Philippines. Particular a
 The data used for the R analysis and climate reconstruction were taken from the MODE-RA ensemble mean and from the Climatology III course. All sources are listed below.
 
 ## Authors
-- Emilie Streilein
-- Jil Meyer
+- Jil Meyer (22-116-008)
+- Emilie Streilein (23-050-784)
+
 
 ## Directory Structure
 ```text
