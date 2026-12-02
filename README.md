@@ -24,20 +24,35 @@ ParkerEruption/
 ```
 
 ## Other Files
+Chosen for the poster Figure 1 and 2 because:
 
 ### `Fig1_timeseries_JJA.pdf`
+Temperature trend 1600–1680, red: smoothed temperature trend using an 11-year average
+The summer temperature in the Northern Hemisphere jumps in 1641 from slightly positive (1640) to around −0.43 °C compared with the 1606–1635 average. It remained clearly below average until 1643 and recovered by around 1647.
+In Europe, the drop was even more pronounced (around −0.7 °C in 1641).
 
 ### `Fig2_JJA_temp_maps_1640-1645.pdf`
+1640–1645 – Time frame from the paper
+The cooling is most pronounced over land, particularly over Siberia, Central Asia, North America and the Mediterranean region (down to around −2 °C). It is less pronounced over the oceans – a typical sign of volcanic cooling.
+It persists over the years, but becomes less pronounced.
 
 ### `Fig3a_DJF_temp_maps.pdf`
-
+This is consistent with temperature patterns: Northern Eurasia and Northern Europe are significantly too warm, whilst Canada and Central Asia are too cold. This is the well-known ‘winter warming’ following tropical outbursts.
+In the second winter (1642/43), the pattern is no longer so clear-cut.
 ### `Fig3b_DJF_slp_maps.pdf`
+The following winter: In the winter of 1641/42, the pressure pattern shows a clear pattern: low pressure over the Arctic and high pressure in the mid-latitudes (North Pacific, North Atlantic, Eurasia). This corresponds to a positive Arctic Oscillation (AO).
 
 ### `Fig4_JJA_prec_maps_1641-1645.pdf`
+Precipitation anomaly: In 1641, the Sahel region is significantly drier, as are parts of South Asia and Arabia. It is wetter over the tropical Indian Ocean and the western Pacific. This is consistent with a weakened summer monsoon following a tropical outbreak. Mount Parker is located at 6°N.
+In the following years, the pattern becomes less clear and more patchy.
 
 ### `Fig5_superposed_epoch.pdf`
+Comparison with other eruptions: In 1641, the year of the eruption, the Northern Hemisphere cooled by around −0.46 °C; the average for such events is around −0.31 °C. The cooling in 1641 was therefore more pronounced and lasted longer (still around −0.2 °C even after 5 years).
+In Europe, the individual events vary widely (from around −1.2 to +0.5 °C). The signal is less robust there
 
 ### `Fig6_forcings.pdf`
+Volcanic and Solar Forcing: Volcanic aerosols affect the radiation balance by increasing the reflection of solar radiation.
+Changes in solar irradiance also affect the energy balance.
 
 ## Code
 Scripts should be run in the following order:
@@ -59,7 +74,6 @@ Scripts should be run in the following order:
 4. Gao, C., Ludlow, F., Matthews, J. A., Stine, A. R., Robock, A., Pan, Y., Breen, R., Nolan, B., & Sigl, M. (2021). Volcanic climate impacts can act as ultimate and proximate causes of Chinese dynastic collapse. Communications Earth & Environment, 2, Article 234. https://doi.org/10.1038/s43247-021-00284-7
 
 Additional Media Source
-
 5. St. Galler Tagblatt. (n.d.). Forschung: Klimaschocks durch Vulkane – Naturgewalten schreiben Weltgeschichte. https://www.tagblatt.ch/leben/forschung-klimaschocks-durch-vulkane-naturgewalten-schreiben-weltgeschichte-ld.2217979
 
 ## Data Sources
