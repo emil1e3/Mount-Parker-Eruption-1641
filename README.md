@@ -49,12 +49,28 @@ Scripts should be run in the following order:
 ## R Environment
 **R version:** —
 
-Packages with source *not recorded* have no version in an renv.lock; run `sessionInfo()` in the project to find them.
+## Scientific References
+1. Chen, K., Ning, L., Liu, Z., Liu, J., Yan, M., Sun, W., et al. (2020). One drought and one volcanic eruption influenced the history of China: The Late Ming Dynasty mega-drought. Geophysical Research Letters, 47(16), e2020GL088124. https://doi.org/10.1029/2020GL088124
 
-| Package | Version | Source |
-| :------ | :------ | :----- |
-| `maps` | — | not recorded |
-| `ncdf4` | — | not recorded |
+2. Sun, W., Chen, D., Lü, G., Ning, L., Gao, C., Zhang, R., Wang, B., & Liu, J. (2023). Impacts of major volcanic eruptions over the past two millennia on both global and Chinese climates: A review. Science China Earth Sciences, 66. https://doi.org/10.1007/s11430-022-1218-0
+
+3. Stoffel, M., Corona, C., Ludlow, F., Sigl, M., Huhtamaa, H., Garnier, E., Helama, S., Guillet, S., Crampsie, A., Kleemann, K., Camenisch, C., McConnell, J., & Gao, C. (2022). Climatic, weather, and socio-economic conditions corresponding to the mid-17th-century eruption cluster. Climate of the Past, 18, 1083–1108. https://doi.org/10.5194/cp-18-1083-2022
+
+4. Gao, C., Ludlow, F., Matthews, J. A., Stine, A. R., Robock, A., Pan, Y., Breen, R., Nolan, B., & Sigl, M. (2021). Volcanic climate impacts can act as ultimate and proximate causes of Chinese dynastic collapse. Communications Earth & Environment, 2, Article 234. https://doi.org/10.1038/s43247-021-00284-7
+
+Additional Media Source
+
+5. St. Galler Tagblatt. (n.d.). Forschung: Klimaschocks durch Vulkane – Naturgewalten schreiben Weltgeschichte. https://www.tagblatt.ch/leben/forschung-klimaschocks-durch-vulkane-naturgewalten-schreiben-weltgeschichte-ld.2217979
+
+## Data Sources
+
+Climate reconstructions: ModE-RA (Modern Era Reanalysis) ensemble mean.
+
+Additional materials: Climatology III course materials.
+
+Climate variables: Temperature, sea-level pressure (SLP), and precipitation.
+
+Analysis period: 1640–1645, with additional historical context covering the mid-17th century.
 
 ---
 *README generated with READMEBuilder on 02 December 2026.*
