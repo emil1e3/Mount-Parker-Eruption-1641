@@ -1,4 +1,4 @@
-# Mount Parker Eruption 1641
+# Mount Melibengoy Eruption 1641
 
 ## Description
 Research into the 1641 eruption of Mount Parker in the Philippines. Particular attention is paid to both local and large-scale climatic consequences. The study also examines the end of the Ming Dynasty and the mega-drought in China.
