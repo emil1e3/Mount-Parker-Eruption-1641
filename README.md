@@ -138,10 +138,12 @@ The figure numbers on the poster differ from the file names of the R output
 2.  Delfin, F. G., Newhall, C. G., Martinez, M. L., Salonga, N. D., Bayon, F. E. B., Trimble, D., Solidum, R. (1997). Geological, 14C, and historical evidence for a 17th Century Eruption of Parker Volcano, Mindanao, Philippines. Journal of the Geological Society of the Philippines, 52(1), 25–42.
    
 3.  Gao, C., Ludlow, F., Matthews, J. A., Stine, A. R., Robock, A., Pan, Y., Breen, R., Nolan, B., & Sigl, M. (2021). Volcanic climate impacts can act as ultimate and proximate causes of Chinese dynastic collapse. Communications Earth & Environment, 2, Article 234. https://doi.org/10.1038/s43247-021-00284-7
+   
+4.  Global Volcanism Program. (n.d.). Mélébingóy (Volcano Number 271011). Smithsonian Institution. Retrieved 4 December 2026, from https://volcano.si.edu/volcano.cfm?vn=271011
 
-4.  Stoffel, M., Corona, C., Ludlow, F., Sigl, M., Huhtamaa, H., Garnier, E., Helama, S., Guillet, S., Crampsie, A., Kleemann, K., Camenisch, C., McConnell, J., & Gao, C. (2022). Climatic, weather, and socio-economic conditions corresponding to the mid-17th-century eruption cluster. Climate of the Past, 18, 1083–1108. https://doi.org/10.5194/cp-18-1083-2022
+5.  Stoffel, M., Corona, C., Ludlow, F., Sigl, M., Huhtamaa, H., Garnier, E., Helama, S., Guillet, S., Crampsie, A., Kleemann, K., Camenisch, C., McConnell, J., & Gao, C. (2022). Climatic, weather, and socio-economic conditions corresponding to the mid-17th-century eruption cluster. Climate of the Past, 18, 1083–1108. https://doi.org/10.5194/cp-18-1083-2022
 
-5.  Yue, W., Chen, F., Torbenson, M. C. A., Zhao, X., Zeng, Z., Xu, Y., Hu, M., Wang, S., Hou, T., Zhang, H., Chen, Y. (2024). Late Ming Dynasty weak monsoon induced a harmonized megadrought across north-to-south China. Communications Earth & Environment, 5, Article 439. https://doi.org/10.1038/s43247-024-01602-5
+6.  Yue, W., Chen, F., Torbenson, M. C. A., Zhao, X., Zeng, Z., Xu, Y., Hu, M., Wang, S., Hou, T., Zhang, H., Chen, Y. (2024). Late Ming Dynasty weak monsoon induced a harmonized megadrought across north-to-south China. Communications Earth & Environment, 5, Article 439. https://doi.org/10.1038/s43247-024-01602-5
 
 
 
