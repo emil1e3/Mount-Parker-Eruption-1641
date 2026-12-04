@@ -3,8 +3,11 @@
 ## Description
 Research into the 1641 eruption of Mount Parker in the Philippines. Particular attention is paid to both local and large-scale climatic consequences. The study also examines the end of the Ming Dynasty and the mega-drought in China.
 
+## Note on Naming
+We use the local name Mount Melibengoy; "Parker" was only assigned later by the US Army Map Service, after General Frank Parker who surveyed Mindanao by air in the 1930s, but remains common in the literature on the 1641 eruption.
+
 ## Instructions
-The data used for the R analysis and climate reconstruction were taken from the MODE-RA ensemble mean and from the Climatology III course. All sources are listed below.
+The data used for the R analysis and climate reconstruction were taken from the MODE-RA ensemble mean and from the Climatology III course. The data used for the ArcGIS map was taken from ESRI and the GIS user community. All sources are listed below.
 
 ## Authors
 - Jil Meyer (22-116-008)
@@ -14,7 +17,6 @@ The data used for the R analysis and climate reconstruction were taken from the 
 ## Directory Structure
 ```text
 ParkerEruption/
-├── Map.jpg
 ├── Fig1_timeseries_JJA.pdf
 ├── Fig2_JJA_temp_maps_1640-1645.pdf
 ├── Fig3a_DJF_temp_maps.pdf
@@ -22,7 +24,9 @@ ParkerEruption/
 ├── Fig4_JJA_prec_maps_1641-1645.pdf
 ├── Fig5_superposed_epoch.pdf
 ├── Fig6_forcings.pdf
-└── Vulkan1641_Plots.R
+├── Vulkan1641_Plots.R
+├── Map.jpg
+└── mount_melibengo.csv
 ```
 
 ## Other Files
