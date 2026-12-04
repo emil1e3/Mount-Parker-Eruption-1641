@@ -40,27 +40,24 @@ The summer temperature in the Northern Hemisphere jumps in 1641 from slightly po
 In Europe, the drop was even more pronounced (around −0.7 °C in 1641)
 
 ### `Fig2_JJA_temp_maps_1640-1645.pdf`
-This figure was selected because it shows the geographical distribution of the cooling following the eruption. It complements Figure 1 by illustrating where the temperature anomalies were strongest and how their spatial extent changed over time. The 1640-1645 frame years were chosen following the research from Chen et al. 2020 which showed that the climatic effects were not limited to the year of the outbreak. The cooling is most pronounced over land, particularly over Siberia, Central Asia, North America and the Mediterranean region (down to around −2 °C). It is less pronounced over the oceans – a typical sign of volcanic cooling.
-It persists over the years, but becomes less pronounced.
-
-Together, these two figures communicate both the temporal evolution and the geographical distribution of the climatic response to the eruption.
+This figure was selected because it shows the geographical distribution of the cooling following the eruption. It complements Figure 1 by illustrating where the temperature anomalies were strongest and how their spatial extent changed over time. The 1640-1645 frame years were chosen following the research from Chen et al. 2020 which showed that the climatic effects were not limited to the year of the outbreak. The cooling is most pronounced over land, particularly over Siberia, Central Asia, North America and the Mediterranean region (down to around −2 °C). It is less pronounced over the oceans. It persists over the years, but becomes less.
 
 ### `Fig3a_DJF_temp_maps.pdf`
-This is consistent with temperature patterns: Northern Eurasia and Northern Europe are significantly too warm, whilst Canada and Central Asia are too cold. This is the well-known ‘winter warming’ following tropical outbursts.
+This is consistent with temperature patterns: Northern Eurasia and Northern Europe are significantly too warm, whilst Canada and Central Asia are too cold. Which shows the ‘winter warming’ following tropical outbursts.
 In the second winter (1642/43), the pattern is no longer so clear-cut.
 ### `Fig3b_DJF_slp_maps.pdf`
-The following winter: In the winter of 1641/42, the pressure pattern shows a clear pattern: low pressure over the Arctic and high pressure in the mid-latitudes (North Pacific, North Atlantic, Eurasia). This corresponds to a positive Arctic Oscillation (AO).
+In the winter of 1641/42, the pressure pattern shows a clear pattern: low pressure over the Arctic and high pressure in the mid-latitudes (North Pacific, North Atlantic, Eurasia). This corresponds to a positive Arctic Oscillation (AO).
 
 ### `Fig4_JJA_prec_maps_1641-1645.pdf`
-Precipitation anomaly: In 1641, the Sahel region is significantly drier, as are parts of South Asia and Arabia. It is wetter over the tropical Indian Ocean and the western Pacific. This is consistent with a weakened summer monsoon following a tropical outbreak. Mount Parker is located at 6°N.
+In 1641, the Sahel region is significantly drier, as are parts of South Asia and Arabia. It is wetter over the tropical Indian Ocean and the western Pacific. This is consistent with a weakened summer monsoon following a tropical outbreak. Mount Parker is located at 6°N.
 In the following years, the pattern becomes less clear and more patchy.
 
 ### `Fig5_superposed_epoch.pdf`
-Comparison with other eruptions: In 1641, the year of the eruption, the Northern Hemisphere cooled by around −0.46 °C; the average for such events is around −0.31 °C. The cooling in 1641 was therefore more pronounced and lasted longer (still around −0.2 °C even after 5 years).
-In Europe, the individual events vary widely (from around −1.2 to +0.5 °C). The signal is less robust there
+In 1641, the year of the eruption, the Northern Hemisphere cooled by around −0.46 °C, the average for such events is around −0.31 °C. The cooling in 1641 was therefore more pronounced and lasted longer (still around −0.2 °C even after 5 years).
+In Europe, the individual events vary widely (from around −1.2 to +0.5 °C). The signal is less robust there.
 
 ### `Fig6_forcings.pdf`
-Volcanic and Solar Forcing: Volcanic aerosols affect the radiation balance by increasing the reflection of solar radiation.
+Volcanic aerosols affect the radiation balance by increasing the reflection of solar radiation.
 Changes in solar irradiance also affect the energy balance.
 
 ## Code
@@ -92,7 +89,7 @@ The map shows the location of Mount Melibengoy  in the Philippines in relation t
 | Layer | Content | Source |
 |---|---|---|
 | Mount Melibengoy | Point, 6.113°N, 124.892°E (WGS 84), from `mount_melibengoy.csv` | Global Volcanism Program, Smithsonian Institution: "Melibengoy" (Volcano Number 271011), https://volcano.si.edu/volcano.cfm?vn=271011. Original coordinates 6°06.8'N, 124°53.5'E, rounded to three decimals |
-| Ming Dynasty 1582 | Polygon, extent of the Ming Dynasty in 1582 | [SOURCE: Bol, Peter, 1582 Ming, 2021, https://services7.arcgis.com/iEMmryaM5E3wkdnU/arcgis/rest/services/1582_Ming/FeatureServer] |
+| Ming Dynasty 1582 | Polygon, extent of the Ming Dynasty in 1582 | Bol, Peter, 1582 Ming, 2021, https://services7.arcgis.com/iEMmryaM5E3wkdnU/arcgis/rest/services/1582_Ming/FeatureServer |
 | Basemap | Esri World Topographic Map | Esri, TomTom, Garmin, FAO, NOAA, USGS, © OpenStreetMap contributors, and the GIS User Community |
 
 ### Processing (ArcGIS Pro)
@@ -100,8 +97,7 @@ The map shows the location of Mount Melibengoy  in the Philippines in relation t
 1. `mount_melibengoy.csv` converted to a point layer with *XY Table To Point*
    (X = `longitude`, Y = `latitude`, coordinate system GCS WGS 1984).
 2. Ming polygon added as a separate layer (semi-transparent fill).
-3. Map projection: [PROJECTION, e.g. Lambert Azimuthal Equal Area, central
-   meridian 115°E, latitude of origin 15°N]. Layout with scale bar,
+3. Layout with scale bar,
    north arrow and legend; exported as JPG.
 
 ### Why the 1582 extent
