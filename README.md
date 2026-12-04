@@ -158,5 +158,8 @@ Climate variables: Temperature, sea-level pressure (SLP), and precipitation.
 
 Analysis period: 1640–1645, with additional historical context covering the mid-17th century.
 
+## AI-Usage
+We used AI (ChatGPT) to gain an overview of the data and to finalise the code for the climate reconstructions. And we used it to give us inspiration with the design and colour scheme of the poster.
+
 ---
 *README generated with READMEBuilder on 02 December 2026.*
