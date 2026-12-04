@@ -14,6 +14,7 @@ The data used for the R analysis and climate reconstruction were taken from the 
 ## Directory Structure
 ```text
 ParkerEruption/
+├── Map.jpg
 ├── Fig1_timeseries_JJA.pdf
 ├── Fig2_JJA_temp_maps_1640-1645.pdf
 ├── Fig3a_DJF_temp_maps.pdf
@@ -25,7 +26,7 @@ ParkerEruption/
 ```
 
 ## Other Files
-## Figures and Selection for the Poster
+## Figures
 The analysis produced six figures, each illustrating a different aspect of the climatic response to the 1641 Mount Parker eruption.
 For the final poster, Figures 1 and 2 were selected because they provide the clearest overview of the climatic impact of the eruption.
 
@@ -58,8 +59,6 @@ In Europe, the individual events vary widely (from around −1.2 to +0.5 °C). T
 Volcanic and Solar Forcing: Volcanic aerosols affect the radiation balance by increasing the reflection of solar radiation.
 Changes in solar irradiance also affect the energy balance.
 
-
-
 ## Code
 Scripts should be run in the following order:
 
@@ -77,6 +76,57 @@ Scripts should be run in the following order:
 | :------ | :------ |
 | `maps`  | 3.4.3   |
 | `ncdf4` | 1.24    |
+
+## Location map (overview)
+
+**File:** `Layout.jpg` (ArcGIS Pro layout)
+
+The map shows the location of Mount Melibengoy  in the Philippines in relation to the extent of the Ming Dynasty. It serves as a spatial reference for the poster: the eruption took place in Southeast Asia, while its societal consequences are discussed for Ming China.
+
+### Data
+
+| Layer | Content | Source |
+|---|---|---|
+| Mount Melibengoy | Point, 6.113°N, 124.892°E (WGS 84), from `mount_melibengoy.csv` | Global Volcanism Program, Smithsonian Institution: "Melibengoy" (Volcano Number 271011), https://volcano.si.edu/volcano.cfm?vn=271011. Original coordinates 6°06.8'N, 124°53.5'E, rounded to three decimals |
+| Ming Dynasty 1582 | Polygon, extent of the Ming Dynasty in 1582 | [SOURCE: Bol, Peter, 1582 Ming, 2021, https://services7.arcgis.com/iEMmryaM5E3wkdnU/arcgis/rest/services/1582_Ming/FeatureServer] |
+| Basemap | Esri World Topographic Map | Esri, TomTom, Garmin, FAO, NOAA, USGS, © OpenStreetMap contributors, and the GIS User Community |
+
+### Processing (ArcGIS Pro)
+
+1. `mount_melibengoy.csv` converted to a point layer with *XY Table To Point*
+   (X = `longitude`, Y = `latitude`, coordinate system GCS WGS 1984).
+2. Ming polygon added as a separate layer (semi-transparent fill).
+3. Map projection: [PROJECTION, e.g. Lambert Azimuthal Equal Area, central
+   meridian 115°E, latitude of origin 15°N]. Layout with scale bar,
+   north arrow and legend; exported as JPG.
+
+### Why the 1582 extent
+The Ming extent of 1582 remained largely unchanged until the dynasty fell in 1644.
+The map is therefore a suitable approximation of the territory affected at the time of the eruption.
+
+### Limitations
+
+- The map is schematic. Historical borders were not sharply defined, and the
+  polygon is a simplified modern reconstruction.
+- By 1641 the Ming had lost control of most of the northeast (Manchuria) to the
+  Manchu (Later Jin/Qing), so the northeastern part of the polygon does not
+  correspond to the territory actually controlled in 1641.
+
+## Selection for the poster
+### Figure overview (poster vs. repository)
+
+The figure numbers on the poster differ from the file names of the R output
+(`Fig1`–`Fig6` are the script's plot numbers).
+
+| Poster figure | Content | File | Source / credit |
+|---|---|---|---|
+| Figure 1 | Location map, Mount Melibengoy and Ming Dynasty (1582) | `Layout.jpg` | Own map (ArcGIS Pro). Volcano: GVP, Smithsonian Institution. Ming extent: [Bol, Peter, 1582 Ming, 2021, https://services7.arcgis.com/iEMmryaM5E3wkdnU/arcgis/rest/services/1582_Ming/FeatureServer]. Basemap: Esri, TomTom, Garmin, FAO, NOAA, USGS, © OpenStreetMap contributors, and the GIS User Community |
+| Figure 2 | Present-day caldera (Lake Holon) | not in repository | [Bird, Maia (2017), eBON, Babblers, Sunbirds, and Volcano: A Trip Up Lake Holon,(https://ebonph.wordpress.com/2017/07/31/babblers-sunbirds-and-volcano-a-trip-up-lake-holon/)] |
+| Figure 3 | Summer temperature anomalies, NH and Europe (1600–1680) | `Fig1_timeseries_JJA.pdf` | Own analysis, ModE-RA ensemble mean |
+| Figure 4 | JJA temperature maps 1640–1645 | `Fig2_JJA_temp_maps_1640-1645.pdf` | Own analysis, ModE-RA ensemble mean |
+
+
+
 ## Scientific References
 
 1. Chen, K., Ning, L., Liu, Z., Liu, J., Yan, M., Sun, W., et al. (2020). One drought and one volcanic eruption influenced the history of China: The Late Ming Dynasty mega-drought. Geophysical Research Letters, 47(16), e2020GL088124. https://doi.org/10.1029/2020GL088124
