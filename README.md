@@ -4,7 +4,7 @@
 Research into the 1641 eruption of Mount Parker in the Philippines. Particular attention is paid to both local and large-scale climatic consequences. The study also examines the end of the Ming Dynasty and the mega-drought in China.
 
 ## Note on Naming
-We use the local name Mount Melibengoy; "Parker" was only assigned later by the US Army Map Service, after General Frank Parker who surveyed Mindanao by air in the 1930s, but remains common in the literature on the 1641 eruption.
+We use the local name Mount Melibengoy. "Parker" was only assigned later by the US Army Map Service, after General Frank Parker who surveyed Mindanao by air in the 1930s, but remains common in the literature on the 1641 eruption.
 
 ## Instructions
 The data used for the R analysis and climate reconstruction were taken from the MODE-RA ensemble mean and from the Climatology III course. The data used for the ArcGIS map was taken from ESRI and the GIS user community. All sources are listed below.
@@ -53,7 +53,7 @@ In 1641, the Sahel region is significantly drier, as are parts of South Asia and
 In the following years, the pattern becomes less clear and more patchy.
 
 ### `Fig5_superposed_epoch.pdf`
-In 1641, the year of the eruption, the Northern Hemisphere cooled by around −0.46 °C, the average for such events is around −0.31 °C. The cooling in 1641 was therefore more pronounced and lasted longer (still around −0.2 °C even after 5 years).
+In 1641, the year of the eruption, the Northern Hemisphere cooled by around −0.46 °C. The cooling in 1641 lasted over years (still around −0.2 °C even after 5 years).
 In Europe, the individual events vary widely (from around −1.2 to +0.5 °C). The signal is less robust there.
 
 ### `Fig6_forcings.pdf`
@@ -98,7 +98,7 @@ The map shows the location of Mount Melibengoy  in the Philippines in relation t
    (X = `longitude`, Y = `latitude`, coordinate system GCS WGS 1984).
 2. Ming polygon added as a separate layer (semi-transparent fill).
 3. Layout with scale bar,
-   north arrow and legend; exported as JPG.
+   north arrow and legend; exported.
 
 ### Why the 1582 extent
 The Ming extent of 1582 remained largely unchanged until the dynasty fell in 1644.
@@ -121,7 +121,7 @@ The figure numbers on the poster differ from the file names of the R output
 | Poster figure | Content | File | Source / credit |
 |---|---|---|---|
 | Figure 1 | Location map, Mount Melibengoy and Ming Dynasty (1582) | `Layout.jpg` | Own map (ArcGIS Pro). Volcano: GVP, Smithsonian Institution. Ming extent: [Bol, Peter, 1582 Ming, 2021, https://services7.arcgis.com/iEMmryaM5E3wkdnU/arcgis/rest/services/1582_Ming/FeatureServer]. Basemap: Esri, TomTom, Garmin, FAO, NOAA, USGS, © OpenStreetMap contributors, and the GIS User Community |
-| Figure 2 | Present-day caldera (Lake Holon) | not in repository | [Bird, Maia (2017), eBON, Babblers, Sunbirds, and Volcano: A Trip Up Lake Holon,(https://ebonph.wordpress.com/2017/07/31/babblers-sunbirds-and-volcano-a-trip-up-lake-holon/)] |
+| Figure 2 | Present-day caldera (Lake Holon) | not in repository | [Bird, Maia (2017), eBON, Babblers, Sunbirds, and Volcano: A Trip Up Lake Holon,https://ebonph.wordpress.com/2017/07/31/babblers-sunbirds-and-volcano-a-trip-up-lake-holon/] |
 | Figure 3 | Summer temperature anomalies, NH and Europe (1600–1680) | `Fig1_timeseries_JJA.pdf` | Own analysis, ModE-RA ensemble mean |
 | Figure 4 | JJA temperature maps 1640–1645 | `Fig2_JJA_temp_maps_1640-1645.pdf` | Own analysis, ModE-RA ensemble mean |
 
@@ -145,12 +145,6 @@ The figure numbers on the poster differ from the file names of the R output
 
 ## Data Sources
 The climate analysis is based on the ModE-RA ensemble mean reconstruction.
-The following climate variables were analysed:
-Temperature
-Sea-level pressure (SLP)
-Precipitation
-
-The main analysis focuses on the period 1640–1645, with additional historical context covering the mid-17th century.
 
 Additional materials: Climatology III course materials.
 
